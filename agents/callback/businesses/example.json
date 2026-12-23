@@ -1,0 +1,32 @@
+{
+  "id": "example-plumbing",
+  "name": "Example Plumbing",
+  "live": false,
+  "testPhones": ["+15555550100"],
+  "testEmails": ["you@example.com"],
+  "twilioNumber": "+15555550111",
+  "forwardTo": "+15555550122",
+  "ringSeconds": 20,
+  "owner": { "phone": "+15555550122", "email": "owner@example.com" },
+  "emailFrom": "hello@example.com",
+  "postalAddress": "1 Example Street, Springfield",
+  "timezone": "America/New_York",
+  "hours": { "start": 9, "end": 19 },
+  "bookingUrl": "https://example.com/book",
+  "missedCallText": "Hi, it's the automated assistant at Example Plumbing. Sorry we missed your call! What can we help with? Reply STOP to opt out.",
+  "followUps": [
+    { "afterMinutes": 120, "channel": "sms", "text": "Hi {name}, {business} again. Do you still need a hand? Reply here, or book at {bookingUrl}" },
+    { "afterMinutes": 1440, "channel": "email", "subject": "Still need help? - {business}", "text": "Hi {name},\n\nWe missed your call and want to make sure you're looked after. Reply to this email, or book at {bookingUrl}" },
+    { "afterMinutes": 1440, "channel": "sms", "text": "Last check-in from {business}. If you still need us, just reply here and we'll help." }
+  ],
+  "facts": [
+    "Open Monday to Friday, 8am to 6pm.",
+    "We fix leaks, drains, water heaters and toilets.",
+    "The call-out fee is $89, and it comes off the bill if we do the work."
+  ],
+  "rules": [
+    "Sound friendly and calm. Use plain English and no emoji.",
+    "For a leak happening now, tell them to turn off the main water valve, and mark it urgent."
+  ],
+  "maxTextsPerDay": 200
+}

@@ -1,0 +1,7 @@
+node_modules/
+.wrangler/
+.dev.vars*
+worker-configuration.d.ts
+# Client settings hold real phone numbers. Only the example is committed.
+businesses/*
+!businesses/example.json

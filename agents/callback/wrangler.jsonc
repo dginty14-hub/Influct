@@ -1,0 +1,15 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "influct-callback-agent",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-12-23",
+  "triggers": { "crons": ["* * * * *"] },
+  "d1_databases": [
+    // Replace database_id with the id printed by: npx wrangler d1 create influct-callback
+    { "binding": "DB", "database_name": "influct-callback", "database_id": "00000000-0000-0000-0000-000000000000", "migrations_dir": "migrations" }
+  ],
+  "send_email": [{ "name": "EMAIL" }],
+  "vars": { "GEMINI_MODEL": "gemini-helium" },
+  "secrets": { "required": ["TWILIO_ACCOUNT_SID", "TWILIO_AUTH_TOKEN", "GEMINI_API_KEY"] },
+  "observability": { "enabled": true, "traces": { "enabled": true } }
+}

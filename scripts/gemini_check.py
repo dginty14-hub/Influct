@@ -12,7 +12,8 @@ if not os.environ.get("GEMINI_API_KEY"):
     sys.exit("Set GEMINI_API_KEY first. Create a key at https://aistudio.google.com/apikey")
 
 try:
-    interaction = genai.Client().interactions.create(
+    client = genai.Client()
+    interaction = client.interactions.create(
         model=MODEL, input="Explain how AI works in a few words"
     )
 except Exception as exc:
